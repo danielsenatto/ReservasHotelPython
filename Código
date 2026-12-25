@@ -1,11 +1,3 @@
-# Estudo feito para treinar a linguagem Python,
-criando um esquema de reservas de um hotel.
-
-.
-.
-.
-.
-
 print("SISTEMA DE RESERVAS - HOTEL")
 
 diarias = int(input("Quantidade de diárias:"))
